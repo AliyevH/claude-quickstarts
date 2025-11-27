@@ -6,6 +6,10 @@ set -e
 
 python http_server.py > /tmp/server_logs.txt 2>&1 &
 
+
+cd computer_use_demo
+uvicorn app.api:app --reload --host 0.0.0.0 --port 8000
+
 STREAMLIT_SERVER_PORT=8501 python -m streamlit run computer_use_demo/streamlit.py > /tmp/streamlit_stdout.log &
 
 echo "✨ Computer Use Demo is ready!"

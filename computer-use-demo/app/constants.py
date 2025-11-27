@@ -1,0 +1,2 @@
+DEFAULT_MODEL = "claude-sonnet-4-5-20250929"
+DEFAULT_TOOL_VERSION = "computer_use_20250124"
